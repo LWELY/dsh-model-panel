@@ -2,6 +2,8 @@
 
 **在 DSH 对话区直接管模型。** 对话区顶部多一个 **「模型」** 标签，和「对话 / 统计」并排：不用打开设置面板，就能管理供应商、模型、API Key、上下文窗口、最大输出、温度，以及每个模型的前缀缓存 key。
 
+> **一键安装**：下载 [Latest Release](https://github.com/LWELY/dsh-model-panel/releases/latest) 的 zip 并解压；DSH → 插件 → 添加本地插件 → 选 `dsh-model-suite` → 刷新页面。
+
 > **前置**：本插件是 [`@fonlan/dsh-model-router`](https://github.com/fonlan/dsh-model-router) 的配套 UI，需要 **model-router >= 0.4.0**（admin API 在 router 里）。router 太旧时面板会提示升级，不会静默失败。
 
 - DSH 版本：`>= 0.2.2-rc.3`（在 `0.2.2-rc.3` 上验证）
