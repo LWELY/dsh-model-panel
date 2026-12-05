@@ -1,0 +1,66 @@
+{
+  "name": "@fonlan/dsh-model-panel",
+  "version": "0.1.0",
+  "description": "DSH plugin: a Models management view tab inside the conversation area — providers, models, API keys, context window, temperature and per-model prefix-cache keys. Companion UI for @fonlan/dsh-model-router.",
+  "license": "MIT",
+  "author": "fonlan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LWELY/dsh-model-panel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LWELY/dsh-model-panel/issues"
+  },
+  "homepage": "https://github.com/LWELY/dsh-model-panel",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "model-panel",
+    "models",
+    "prompt-cache",
+    "cache-key",
+    "model-router"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "react": "^18.2.0"
+  }
+}

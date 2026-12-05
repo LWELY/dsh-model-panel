@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Model panel",
+    "description": "A Models view tab inside the conversation area: providers, models, API keys, context window, max output and temperature.",
+    "detail": "docs/DETAIL.md"
+  }
+}

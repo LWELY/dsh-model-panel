@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "模型面板",
+    "description": "把模型管理放进对话区标签页：供应商、模型、API Key、上下文窗口、最大输出与温度。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: model-panel
+      name: '@fonlan/dsh-model-panel'
